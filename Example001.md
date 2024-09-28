@@ -1,1 +1,1 @@
-Wiki page for Example001
+Wiki page for [Example001](https://github.com/BlairMoir/SoEx/tree/primary/Example/Example001)
